@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Undangan Tau Nuwa</title>
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            overflow: hidden;
+            color: #E2E8F0; /* Light gray text for elegance */
+        }
+
+        .undangan-container {
+            width: 100vw;
+            height: 100vh;
+            position: relative;
+            background-color: #0d0d0d;
+        }
+
+        .background-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 150%; /* Membuat lebar lebih besar dari 100% untuk pergerakan */
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            opacity: 0.6;
+            filter: brightness(0.7) grayscale(0.3);
+            animation: backgroundMove 25s ease-in-out infinite, backgroundFade 20s ease-in-out infinite;
+        }
+        
+        @keyframes backgroundMove {
+            0% {
+                transform: translateX(0); /* Mulai dari posisi awal */
+            }
+            50% {
+                transform: translateX(-33.33%); /* Bergerak ke kiri untuk menunjukkan bagian kanan */
+            }
+            100% {
+                transform: translateX(0); /* Kembali ke posisi awal */
+            }
+        }
+        
+        @keyframes backgroundFade {
+            0% { background-image: url('https://www.dropbox.com/scl/fi/5vd4i84y3guln7vyz18t7/Foto1.jpg?rlkey=15ij4sehcr049ysvainuaps9u&st=s29cxbva&dl=1'); }
+            25% { background-image: url('https://www.dropbox.com/scl/fi/84z8uwt1updu3n4uji3vg/Foto2.jpg?rlkey=72cb6u1wjruzpeejh609nxg0l&st=8z1ic0p2&dl=1'); }
+            50% { background-image: url('https://www.dropbox.com/scl/fi/84z8uwt1updu3n4uji3vg/Foto2.jpg?rlkey=72cb6u1wjruzpeejh609nxg0l&st=8z1ic0p2&dl=1'); }
+            75% { background-image: url('https://www.dropbox.com/scl/fi/5vd4i84y3guln7vyz18t7/Foto1.jpg?rlkey=15ij4sehcr049ysvainuaps9u&st=s29cxbva&dl=1'); }
+            100% { background-image: url('https://www.dropbox.com/scl/fi/5vd4i84y3guln7vyz18t7/Foto1.jpg?rlkey=15ij4sehcr049ysvainuaps9u&st=s29cxbva&dl=1'); }
+        }
+
+        .slide {
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            opacity: 0;
+            transform: translateY(100%);
+            transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 2rem;
+            box-sizing: border-box;
+            background: rgba(0, 0, 0, 0.5); /* Semi-transparent overlay */
+        }
+        
+        .slide.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        
+.button-nav {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+        
+        .title {
+            font-family: 'Playfair Display', serif;
+            color: #c4a1ff; /* Light purple */
+        }
+
+        .text-heading {
+            font-family: 'Playfair Display', serif;
+            color: #93c5fd; /* Light blue */
+        }
+        
+        /* Specific animations for a more elegant feel */
+        .slide.active .fade-in-up {
+            animation: fadeInUp 1.2s ease-in-out;
+        }
+        .slide.active .fade-in {
+            animation: fadeIn 1.2s ease-in-out;
+        }
+
+        @keyframes fadeInUp {
+            0% { opacity: 0; transform: translateY(20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+    </style>
+
+<!-- Open Graph Meta Tags -->
+<meta content="Undangan Tau Nuwa" property="og:title"/>
+<meta content="Dengan hormat, kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri acara Tau Nuwa pada 13 September 2025 di Desa Tengatiba." property="og:description"/>
+<meta content="https://nongbulor199802-hub.github.io/TauNuwa/Foto1.jpg" property="og:image"/>
+<meta content="https://nongbulor199802-hub.github.io/TauNuwa/" property="og:url"/>
+<meta content="website" property="og:type"/>
+<!-- Twitter Card -->
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Undangan Tau Nuwa" name="twitter:title"/>
+<meta content="Mari hadir bersama dalam acara Tau Nuwa, Sabtu 13 September 2025 di Desa Tengatiba." name="twitter:description"/>
+<meta content="https://nongbulor199802-hub.github.io/TauNuwa/Foto1.jpg" name="twitter:image"/>
+</head>
+<body class="flex items-center justify-center">
+<div class="undangan-container max-w-lg mx-auto shadow-xl rounded-xl">
+<div class="background-image"></div>
+<!-- Slide 1: Opening -->
+<div class="slide active" id="slide-1">
+<h1 class="text-4xl sm:text-5xl font-extrabold mb-4 fade-in title">Undangan Para Bhada Tau Nuwa</h1>
+<p class="text-lg sm:text-xl mb-6 fade-in-up">Kepada Yth. Bapak/Ibu/Saudara/i</p>
+<div class="bg-gradient-to-r from-blue-500 to-purple-600 px-8 py-3 rounded-full shadow-lg cursor-pointer transition-transform duration-300 hover:scale-105 fade-in-up" onclick="showSlide(2)">
+<span class="text-white font-semibold">Buka Undangan</span>
+</div>
+</div>
+<!-- Slide 2: Main Content -->
+<div class="slide" id="slide-2">
+<h2 class="text-3xl sm:text-4xl font-bold mb-6 text-heading fade-in-up">Kami Mengundang Anda</h2>
+<p class="text-base sm:text-lg mb-4 text-center fade-in-up">Merupakan satu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu, Om/Tanta, sahabat, kenalan, dan saudara/i semuanya berkenan hadir dalam acara Para Bhada Tau Nuwa dari saudara:</p>
+<p class="text-xl sm:text-2xl font-bold mt-8 fade-in-up text-purple-400">RD. Rus Sina</p>
+<p class="text-xl sm:text-2xl font-bold fade-in-up text-purple-400">Valens Raga Sina</p>
+<p class="text-xl sm:text-2xl font-bold fade-in-up text-purple-400">Lori Peja Sina</p>
+<p class="text-xl sm:text-2xl font-bold fade-in-up text-purple-400">Oman Sina</p>
+<p class="text-xl sm:text-2xl font-bold fade-in-up text-purple-400">Jevan Sina</p>
+<div class="button-nav">
+<button class="bg-gradient-to-r from-purple-600 to-blue-500 text-white font-semibold px-6 py-2 rounded-full shadow-lg mr-4 transition-transform duration-300 hover:scale-105" onclick="prevSlide()">Kembali</button>
+<button class="bg-gradient-to-r from-blue-500 to-purple-600 text-white font-semibold px-6 py-2 rounded-full shadow-lg transition-transform duration-300 hover:scale-105" onclick="nextSlide()">Berikutnya</button>
+</div>
+</div>
+<!-- Slide 3: Time & Place -->
+<div class="slide" id="slide-3">
+<h2 class="text-3xl sm:text-4xl font-bold mb-6 text-heading fade-in-up">Waktu dan Lokasi</h2>
+<div class="space-y-4 text-center">
+<p class="text-base sm:text-lg fade-in-up">Acara akan dilaksanakan pada:</p>
+<div class="mt-8 p-6 bg-gray-900 rounded-xl shadow-inner border border-blue-400 fade-in-up">
+<p class="text-2xl sm:text-3xl font-bold text-blue-300">Sabtu</p>
+<p class="text-2xl sm:text-3xl font-bold text-blue-300">13 September 2025</p>
+<p class="text-xl sm:text-2xl font-bold mt-4">Pukul 12.00 WITA - Selesai</p>
+</div>
+<div class="mt-8 p-6 bg-gray-900 rounded-xl shadow-inner border border-purple-400 fade-in-up">
+<p class="text-lg sm:text-xl font-bold text-purple-300 mb-2">Bertempat di:</p>
+<p class="text-xl sm:text-2xl font-bold leading-relaxed">Desa Tengatiba, Nunubina, Lorong Gereja Kristus Raja, Rumah Bapak Fransiskus Sina</p>
+</div>
+</div>
+<div class="button-nav">
+<button class="bg-gradient-to-r from-purple-600 to-blue-500 text-white font-semibold px-6 py-2 rounded-full shadow-lg mr-4 transition-transform duration-300 hover:scale-105" onclick="prevSlide()">Kembali</button>
+<button class="bg-gradient-to-r from-blue-500 to-purple-600 text-white font-semibold px-6 py-2 rounded-full shadow-lg transition-transform duration-300 hover:scale-105" onclick="nextSlide()">Berikutnya</button>
+</div>
+</div>
+<!-- Slide 4: Map -->
+<div class="slide" id="slide-4">
+<h2 class="text-3xl sm:text-4xl font-bold mb-6 text-heading fade-in-up">Petunjuk Lokasi</h2>
+<p class="text-base sm:text-lg mb-4 text-center fade-in-up">Silakan gunakan peta di bawah ini untuk panduan menuju lokasi acara.</p>
+<div class="w-full h-80 rounded-xl shadow-lg overflow-hidden fade-in-up">
+<iframe allowfullscreen="" class="w-full h-full border-0" loading="lazy" src="https://maps.google.com/maps?q=-8.658917,121.221861&amp;z=15&amp;output=embed">
+</iframe>
+</div>
+<div class="button-nav">
+<button class="bg-gradient-to-r from-purple-600 to-blue-500 text-white font-semibold px-6 py-2 rounded-full shadow-lg mr-4 transition-transform duration-300 hover:scale-105" onclick="prevSlide()">Kembali</button>
+<button class="bg-gradient-to-r from-blue-500 to-purple-600 text-white font-semibold px-6 py-2 rounded-full shadow-lg transition-transform duration-300 hover:scale-105" onclick="nextSlide()">Berikutnya</button>
+</div>
+</div>
+<!-- Slide 5: Closing -->
+<div class="slide" id="slide-5">
+<h2 class="text-3xl sm:text-4xl font-bold mb-6 text-heading fade-in-up">Terima Kasih</h2>
+<p class="text-base sm:text-lg mb-4 text-center fade-in-up">Atas kehadiran dan dukungan Bapak/Ibu/Saudara/i, kami sampaikan terima kasih yang sebesar-besarnya.</p>
+<p class="text-xl sm:text-2xl font-bold mt-8 fade-in-up text-purple-400">Hormat Kami,</p>
+<p class="text-base sm:text-xl font-semibold fade-in-up text-blue-400">Keluarga Besar Sa'o Nusa Nua,</p>
+<p class="text-base sm:text-xl font-semibold fade-in-up text-blue-400">Keluarga Bpk. Fransiskus Sina</p>
+<div class="button-nav" style="justify-content: center;">
+<button class="bg-gradient-to-r from-red-500 to-pink-600 text-white font-semibold px-6 py-2 rounded-full shadow-lg transition-transform duration-300 hover:scale-105" onclick="showSlide(1)">Tutup</button>
+</div>
+</div>
+<!-- Navigation Buttons -->
+</div>
+<script>
+        let currentSlide = 1;
+        const totalSlides = 5;
+        const slides = document.querySelectorAll('.slide');
+        const navButtons = document.getElementById('nav-buttons');
+        
+        function showSlide(n) {
+            slides.forEach(slide => {
+                slide.classList.remove('active');
+            });
+            
+            const targetSlide = document.getElementById(`slide-${n}`);
+            if (targetSlide) {
+                targetSlide.classList.add('active');
+                currentSlide = n;
+            }
+
+            if (currentSlide === 1) {
+                navButtons.classList.add('hidden');
+            } else {
+                navButtons.classList.remove('hidden');
+            }
+            
+            const nextBtn = document.getElementById('next-btn');
+            if (currentSlide === totalSlides) {
+                nextBtn.textContent = 'Selesai';
+                nextBtn.onclick = function() {
+                    window.location.href = '#slide-1'; // Kembali ke halaman utama
+                    showSlide(1); // Menampilkan slide 1
+                };
+            } else {
+                nextBtn.textContent = 'Berikutnya';
+                nextBtn.onclick = function() {
+                    nextSlide(); // Fungsi default untuk berpindah ke slide berikutnya
+                };
+            }
+        }
+        
+        function nextSlide() {
+            if (currentSlide < totalSlides) {
+                showSlide(currentSlide + 1);
+            }
+        }
+        
+        function prevSlide() {
+            if (currentSlide > 1) {
+                showSlide(currentSlide - 1);
+            }
+        }
+
+        window.addEventListener('load', () => {
+            const params = new URLSearchParams(window.location.search);
+            const slideParam = parseInt(params.get('slide'));
+            if (slideParam && slideParam > 0 && slideParam <= totalSlides) {
+                showSlide(slideParam);
+            } else {
+                showSlide(1);
+            }
+        });
+    </script>
+</body>
+</html>
